@@ -19,12 +19,17 @@ ideas y seguir adquiriendo nuevos conocimientos.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ## 🛠️ Mis proyectos
 
-En este espacio iré compartiendo mis proyectos académicos
-y personales, mostrando mi evolución como estudiante
-y futuro profesional del sector informático.
+En este espacio comparto mis proyectos académicos y personales, mostrando mi evolución como estudiante y futuro profesional del sector informático.
+
+### 🏋️ UcademyGYM Low Cost
+
+Mi primer proyecto web publicado en Internet. Se trata de una página web de un gimnasio ficticio, desarrollada con HTML, CSS y JavaScript durante mi formación en DAW.
+
+- 🌐 [Visitar página web](https://iliputiense.github.io/ucademy-gym/)
+- 📂 [Ver código fuente del proyecto](https://github.com/iliputiense/ucademy-gym)
 
 ##  Mis objetivos
 
